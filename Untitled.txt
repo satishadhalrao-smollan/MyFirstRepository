@@ -14,4 +14,9 @@
 \
 1st Dec 2026\
 - Worked on date and time format issue.\
-- Testing on date formatter.}
+- Testing on date formatter.\
+\
+2nd Dec 2026\
+- Testing on date formatter.\
+- Worked on custom image loader issue.\
+- Worked on bitmaps issue.}
