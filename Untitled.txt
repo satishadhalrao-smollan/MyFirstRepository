@@ -19,4 +19,9 @@
 2nd Dec 2026\
 - Testing on date formatter.\
 - Worked on custom image loader issue.\
-- Worked on bitmaps issue.}
+- Worked on bitmaps issue.
+
+3rd Dec 2026
+- Worked on technical debt points.
+
+}
